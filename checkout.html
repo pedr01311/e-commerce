@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finalizar Compra | PHG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">PHG</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Inicial</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" action="busca.html" method="get">
+        <input type="text" name="q" placeholder="O que você procura?">
+        <button type="submit" aria-label="Buscar">🔍</button>
+      </form>
+      <div class="icon-group">
+        <a class="icon-btn" href="produtos.html" title="Favoritos">♡</a>
+        <a class="icon-btn" href="pedidos.html" title="Carrinho">🛒<span class="badge">1</span></a>
+        <a class="icon-btn" href="cadastro.html" title="Minha conta">☺</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / <a href="pedidos.html">Pedidos</a> / <span>Detalhes de compra</span></div>
+
+  <div class="page-title-bar">
+    <h1>Detalhes de compra</h1>
+  </div>
+
+  <section style="display:grid; grid-template-columns: 1.3fr 1fr; gap: 48px; padding: 24px 0 64px;">
+    <form action="confirmacao.html" method="get">
+      <div class="field-row">
+        <div class="field"><label>Primeiro nome</label><input type="text" placeholder="Primeiro nome" required></div>
+        <div class="field"><label>Sobrenome</label><input type="text" placeholder="Sobrenome" required></div>
+      </div>
+      <div class="field"><label>Rua</label><input type="text" placeholder="Rua e número" required></div>
+      <div class="field"><label>Complemento (opcional)</label><input type="text" placeholder="Apto, bloco, referência"></div>
+      <div class="field-row">
+        <div class="field"><label>Cidade</label><input type="text" placeholder="Cidade" required></div>
+        <div class="field"><label>Telefone</label><input type="tel" placeholder="(00) 00000-0000" required></div>
+      </div>
+      <div class="field"><label>E-mail</label><input type="email" placeholder="voce@email.com" required></div>
+      <div class="checkbox-field">
+        <input type="checkbox" id="save-info" checked>
+        <label for="save-info">Salvar estas informações para agilizar a próxima compra</label>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block" style="margin-top:8px;">Fazer pedido</button>
+    </form>
+
+    <div class="summary-card">
+      <h3>Resumo do pedido</h3>
+      <div class="summary-line"><span>Fone Havit Gamer × 1</span><span>R$ 375,00</span></div>
+      <div class="summary-line"><span>Sub total</span><span>R$ 375,00</span></div>
+      <div class="summary-line"><span>Frete</span><span>Grátis</span></div>
+      <div class="summary-line total"><span>Total</span><span class="value-total">R$ 375,00</span></div>
+
+      <h4 style="margin-top:22px; font-size:.95rem;">Forma de pagamento</h4>
+      <div class="checkbox-field"><input type="radio" name="pay" checked> Cartão de crédito</div>
+      <div class="checkbox-field"><input type="radio" name="pay"> Boleto bancário</div>
+      <div class="checkbox-field"><input type="radio" name="pay"> Pix</div>
+
+      <div class="coupon-row" style="margin-top:10px;">
+        <input type="text" placeholder="Cupom">
+        <button type="button" class="btn btn-primary">Aplicar</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">PHG</div>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="sobre.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Loja</h4>
+      <ul>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="pedidos.html">Meus pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 PHG Periféricos Gamer. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>

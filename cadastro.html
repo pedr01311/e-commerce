@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadastro | PHG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">PHG</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Inicial</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cadastro.html" class="active">Cadastro</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" action="busca.html" method="get">
+        <input type="text" name="q" placeholder="O que você procura?">
+        <button type="submit" aria-label="Buscar">🔍</button>
+      </form>
+      <div class="icon-group">
+        <a class="icon-btn" href="produtos.html" title="Favoritos">♡</a>
+        <a class="icon-btn" href="pedidos.html" title="Carrinho">🛒<span class="badge">1</span></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="form-split">
+    <div class="form-visual">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <rect x="20" y="30" width="90" height="140" rx="14" fill="#fff" opacity=".14"/>
+        <rect x="34" y="46" width="62" height="94" rx="6" fill="#fff" opacity=".22"/>
+        <circle cx="65" cy="156" r="6" fill="#fff"/>
+        <circle cx="150" cy="90" r="40" fill="#fff" opacity=".12"/>
+        <path d="M130 90 l14 14 26 -30" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="form-panel">
+      <div class="form-inner">
+        <h2>Cadastre-se</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <form action="confirmacao.html" method="get">
+          <div class="field">
+            <label for="r-nome">Nome</label>
+            <input type="text" id="r-nome" name="nome" placeholder="Seu nome completo" required>
+          </div>
+          <div class="field">
+            <label for="r-email">E-mail</label>
+            <input type="email" id="r-email" name="email" placeholder="voce@email.com" required>
+          </div>
+          <div class="field">
+            <label for="r-senha">Senha</label>
+            <input type="password" id="r-senha" name="senha" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+          </div>
+          <div class="checkbox-field">
+            <input type="checkbox" id="r-termos" required>
+            <label for="r-termos">Aceito os termos de uso e a política de privacidade</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Cadastre-se</button>
+        </form>
+        <p class="form-foot-link">Já tem uma conta? <a href="cadastro.html">Entrar</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">PHG</div>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="sobre.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Loja</h4>
+      <ul>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="pedidos.html">Meus pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 PHG Periféricos Gamer. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>

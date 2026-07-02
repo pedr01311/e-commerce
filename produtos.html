@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produtos | PHG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">PHG</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Inicial</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" action="busca.html" method="get">
+        <input type="text" name="q" placeholder="O que você procura?">
+        <button type="submit" aria-label="Buscar">🔍</button>
+      </form>
+      <div class="icon-group">
+        <a class="icon-btn" href="produtos.html" title="Favoritos">♡</a>
+        <a class="icon-btn" href="pedidos.html" title="Carrinho">🛒<span class="badge">1</span></a>
+        <a class="icon-btn" href="cadastro.html" title="Minha conta">☺</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / <span>Produtos</span></div>
+
+  <div class="page-title-bar">
+    <h1>Todos os produtos</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+  </div>
+
+  <div class="search-layout">
+    <aside class="filter-panel">
+      <h4>Categoria</h4>
+      <div class="filter-group">
+        <label><input type="checkbox"> Teclado</label>
+        <label><input type="checkbox"> Mouse</label>
+        <label><input type="checkbox"> Headset</label>
+        <label><input type="checkbox"> Microfone</label>
+        <label><input type="checkbox"> Monitor</label>
+        <label><input type="checkbox"> Webcam</label>
+        <label><input type="checkbox"> Mousepad</label>
+      </div>
+      <h4>Faixa de preço</h4>
+      <div class="filter-group">
+        <div class="price-range">
+          <input type="number" placeholder="Mín.">
+          <input type="number" placeholder="Máx.">
+        </div>
+      </div>
+      <button class="btn btn-outline btn-block" type="button">Aplicar filtros</button>
+    </aside>
+
+    <div>
+      <div class="results-head">
+        <span>8 produtos encontrados</span>
+        <select>
+          <option>Ordenar por relevância</option>
+          <option>Menor preço</option>
+          <option>Maior preço</option>
+          <option>Melhor avaliação</option>
+        </select>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card">
+          <a href="produto.html" class="product-media">
+            <span class="tag">-15%</span>
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Afterglow_AGU.1_Wireless_Headphones.jpg" alt="Fone de ouvido gamer Havit" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="produto.html">Fone Havit Gamer HV-H2232D</a></h3>
+            <div class="price-row"><span class="price">R$ 375,00</span><span class="price-old">R$ 400,00</span></div>
+            <div class="rating"><span class="stars">★★★★☆</span> (150)</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-media">
+            <span class="tag">-35%</span>
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lingbao_JIGUANSHI_Mechanical_Gaming_Keyboard.jpg" alt="Teclado mecânico RGB AK-900" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="#">Teclado Mecânico AK-900</a></h3>
+            <div class="price-row"><span class="price">R$ 140,00</span><span class="price-old">R$ 400,00</span></div>
+            <div class="rating"><span class="stars">★★★★☆</span> (75)</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-media">
+            <span class="tag">-8%</span>
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/LG_L194WT-SF_LCD_monitor.jpg" alt="Monitor gamer IPS 27 polegadas" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="#">Monitor Gamer IPS 27"</a></h3>
+            <div class="price-row"><span class="price">R$ 370,00</span><span class="price-old">R$ 400,00</span></div>
+            <div class="rating"><span class="stars">★★★★★</span> (99)</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-media">
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/USB-Microphone.jpg" alt="Microfone condensador USB Ffiine AM8" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="#">Microfone Ffiine AM8</a></h3>
+            <div class="price-row"><span class="price">R$ 120,00</span></div>
+            <div class="rating"><span class="stars">★★★★★</span> (59)</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-media">
+            <span class="tag">-25%</span>
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/CM_Storm_Inferno_Gaming_Mouse.jpg" alt="Mouse Gamer RGB Vortex" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="#">Mouse Gamer RGB Vortex</a></h3>
+            <div class="price-row"><span class="price">R$ 89,00</span><span class="price-old">R$ 120,00</span></div>
+            <div class="rating"><span class="stars">★★★★☆</span> (64)</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-media">
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A4Tech_OP-005D_on_a_mousemat.JPG" alt="Mousepad XL Speed" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="#">Mousepad XL Speed</a></h3>
+            <div class="price-row"><span class="price">R$ 45,00</span></div>
+            <div class="rating"><span class="stars">★★★★☆</span> (38)</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-media">
+            <span class="tag">-16%</span>
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Webcam_Sweex.jpg" alt="Webcam HD Stream 1080p" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="#">Webcam HD Stream 1080p</a></h3>
+            <div class="price-row"><span class="price">R$ 150,00</span><span class="price-old">R$ 180,00</span></div>
+            <div class="rating"><span class="stars">★★★★☆</span> (41)</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#" class="product-media">
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Creative_Flex_Wired_Headset.jpg" alt="Headset Ffiine AM8 Pro" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="#">Headset Ffiine AM8 Pro</a></h3>
+            <div class="price-row"><span class="price">R$ 210,00</span></div>
+            <div class="rating"><span class="stars">★★★★★</span> (47)</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">PHG</div>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="sobre.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Loja</h4>
+      <ul>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="pedidos.html">Meus pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 PHG Periféricos Gamer. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>

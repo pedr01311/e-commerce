@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resultados da busca | PHG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">PHG</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Inicial</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" action="busca.html" method="get">
+        <input type="text" name="q" placeholder="O que você procura?" value="teclado">
+        <button type="submit" aria-label="Buscar">🔍</button>
+      </form>
+      <div class="icon-group">
+        <a class="icon-btn" href="produtos.html" title="Favoritos">♡</a>
+        <a class="icon-btn" href="pedidos.html" title="Carrinho">🛒<span class="badge">1</span></a>
+        <a class="icon-btn" href="cadastro.html" title="Minha conta">☺</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / <span>Busca</span></div>
+
+  <div class="page-title-bar">
+    <h1>Resultados para "teclado"</h1>
+    <p>Exemplo de página de busca — mostrando os produtos encontrados para o termo digitado.</p>
+  </div>
+
+  <div class="search-layout">
+    <aside class="filter-panel">
+      <h4>Categoria</h4>
+      <div class="filter-group">
+        <label><input type="checkbox" checked> Teclado</label>
+        <label><input type="checkbox"> Mouse</label>
+        <label><input type="checkbox"> Headset</label>
+        <label><input type="checkbox"> Microfone</label>
+        <label><input type="checkbox"> Monitor</label>
+      </div>
+      <button class="btn btn-outline btn-block" type="button">Aplicar filtros</button>
+    </aside>
+
+    <div>
+      <div class="results-head">
+        <span>1 produto encontrado</span>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <a href="produto.html" class="product-media">
+            <span class="tag">-35%</span>
+            <span class="wish-btn">♥</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lingbao_JIGUANSHI_Mechanical_Gaming_Keyboard.jpg" alt="Teclado mecânico RGB AK-900" loading="lazy">
+            <span class="quick-add">Ver produto</span>
+          </a>
+          <div class="product-body">
+            <h3><a href="produto.html">Teclado Mecânico AK-900</a></h3>
+            <div class="price-row"><span class="price">R$ 140,00</span><span class="price-old">R$ 400,00</span></div>
+            <div class="rating"><span class="stars">★★★★☆</span> (75)</div>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin-top:36px; color:var(--color-muted); font-size:.9rem;">Não encontrou o que procurava? <a href="produtos.html" style="color:var(--color-primary); font-weight:600;">Veja todos os produtos</a>.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">PHG</div>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="sobre.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Loja</h4>
+      <ul>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="pedidos.html">Meus pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 PHG Periféricos Gamer. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>

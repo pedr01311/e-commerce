@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato | PHG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">PHG</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Inicial</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" action="busca.html" method="get">
+        <input type="text" name="q" placeholder="O que você procura?">
+        <button type="submit" aria-label="Buscar">🔍</button>
+      </form>
+      <div class="icon-group">
+        <a class="icon-btn" href="produtos.html" title="Favoritos">♡</a>
+        <a class="icon-btn" href="pedidos.html" title="Carrinho">🛒<span class="badge">1</span></a>
+        <a class="icon-btn" href="cadastro.html" title="Minha conta">☺</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> / <span>Contato</span></div>
+  <div class="page-title-bar">
+    <h1>Fale com a gente</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </div>
+
+  <div class="contact-layout">
+    <div class="contact-info-card">
+      <h3>Informações de contato</h3>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation.</p>
+      <div class="contact-item">
+        <span class="ic">📍</span>
+        <div><strong>Endereço</strong><span>Av. dos Periféricos, 900 — Belo Horizonte, MG</span></div>
+      </div>
+      <div class="contact-item">
+        <span class="ic">📞</span>
+        <div><strong>Telefone</strong><span>(31) 0000-0000</span></div>
+      </div>
+      <div class="contact-item">
+        <span class="ic">✉️</span>
+        <div><strong>E-mail</strong><span>contato@phg.com.br</span></div>
+      </div>
+      <div class="contact-item">
+        <span class="ic">🕒</span>
+        <div><strong>Horário</strong><span>Seg. a Sex., 9h às 18h</span></div>
+      </div>
+    </div>
+
+    <div class="contact-form-card">
+      <form action="confirmacao.html" method="get">
+        <div class="field-row">
+          <div class="field">
+            <label for="c-nome">Nome</label>
+            <input type="text" id="c-nome" name="nome" placeholder="Seu nome completo" required>
+          </div>
+          <div class="field">
+            <label for="c-email">E-mail</label>
+            <input type="email" id="c-email" name="email" placeholder="voce@email.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-assunto">Assunto</label>
+          <select id="c-assunto" name="assunto">
+            <option>Dúvida sobre produto</option>
+            <option>Trocas e devoluções</option>
+            <option>Suporte técnico</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-mensagem">Mensagem</label>
+          <textarea id="c-mensagem" name="mensagem" placeholder="Lorem ipsum dolor sit amet, consectetur adipiscing elit..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Enviar mensagem</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">PHG</div>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="sobre.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Loja</h4>
+      <ul>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="pedidos.html">Meus pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 PHG Periféricos Gamer. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meus Pedidos | PHG</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">PHG</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Inicial</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" action="busca.html" method="get">
+        <input type="text" name="q" placeholder="O que você procura?">
+        <button type="submit" aria-label="Buscar">🔍</button>
+      </form>
+      <div class="icon-group">
+        <a class="icon-btn" href="produtos.html" title="Favoritos">♡</a>
+        <a class="icon-btn" href="pedidos.html" title="Carrinho">🛒<span class="badge">1</span></a>
+        <a class="icon-btn" href="cadastro.html" title="Minha conta">☺</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container cart-layout">
+  <div class="breadcrumb"><a href="index.html">Home</a> / <span>Pedidos</span></div>
+  <div class="page-title-bar">
+    <h1>Meus pedidos</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+  </div>
+
+  <div class="cart-table">
+    <div class="cart-row head">
+      <span>Produto</span>
+      <span>Preço</span>
+      <span>Quantidade</span>
+      <span class="col-subtotal">Subtotal</span>
+      <span></span>
+    </div>
+    <div class="cart-row">
+      <div class="cart-product">
+        <div class="cart-thumb">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Afterglow_AGU.1_Wireless_Headphones.jpg" alt="Fone Havit Gamer">
+        </div>
+        <span>Fone Havit Gamer HV-H2232D</span>
+      </div>
+      <span>R$ 375,00</span>
+      <div class="qty-control" style="height:40px;">
+        <span style="width:40px; height:40px; display:flex; align-items:center; justify-content:center;">−</span>
+        <input type="number" min="1" value="1" aria-label="Quantidade">
+        <span style="width:40px; height:40px; display:flex; align-items:center; justify-content:center;">+</span>
+      </div>
+      <span class="col-subtotal">R$ 375,00</span>
+      <span class="remove-btn" title="Remover">✕</span>
+    </div>
+  </div>
+
+  <div class="cart-actions">
+    <a href="produtos.html" class="btn btn-outline">Voltar para a loja</a>
+    <button class="btn btn-outline" type="button">Atualizar carrinho</button>
+  </div>
+
+  <div class="summary-grid">
+    <div>
+      <div class="coupon-row">
+        <input type="text" placeholder="Código de cupom">
+        <button class="btn btn-primary" type="button">Aplicar cupom</button>
+      </div>
+    </div>
+    <div class="summary-card">
+      <h3>Total do pedido</h3>
+      <div class="summary-line"><span>Subtotal</span><span>R$ 375,00</span></div>
+      <div class="summary-line"><span>Frete</span><span>Grátis</span></div>
+      <div class="summary-line total"><span>Total</span><span class="value-total">R$ 375,00</span></div>
+      <a href="checkout.html" class="btn btn-primary btn-block" style="margin-top:16px;">Continuar para o pagamento</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">PHG</div>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+    <div>
+      <h4>Institucional</h4>
+      <ul>
+        <li><a href="sobre.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Loja</h4>
+      <ul>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="pedidos.html">Meus pedidos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 PHG Periféricos Gamer. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>
